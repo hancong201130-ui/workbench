@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/01 07:31",
+ "updated": "2026/12/01 22:31",
  "songs": [
   {
    "rank": 1,
@@ -9,116 +9,116 @@
   },
   {
    "rank": 2,
-   "title": "Boston",
-   "artist": "Stella Lefty",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 3,
-   "title": "Dracula",
-   "artist": "Tame Impala & JENNIE",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 4,
    "title": "All I Want For Christmas Is You",
    "artist": "Mariah Carey",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 5,
+   "rank": 3,
    "title": "Last Christmas",
    "artist": "Wham!",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 6,
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 7,
-   "title": "Stupid Song",
-   "artist": "Olivia Rodrigo",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 8,
-   "title": "BbY WOW",
-   "artist": "Karol G With Judeline & rusowsky",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 9,
+   "rank": 4,
    "title": "Jingle Bell Rock",
    "artist": "Bobby Helms",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 10,
-   "title": "Nicole Kidman",
-   "artist": "ADELA",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 11,
-   "title": "Stop The Wedding!",
-   "artist": "Ashe",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 12,
-   "title": "Patient Zero",
-   "artist": "Taylor Swift",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 13,
-   "title": "Hate That I Made You Love Me",
-   "artist": "Ariana Grande",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 14,
+   "rank": 5,
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
    "platform": "Billboard Hot 100"
   },
   {
+   "rank": 6,
+   "title": "Boston",
+   "artist": "Stella Lefty",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 7,
+   "title": "It's The Most Wonderful Time Of The Year",
+   "artist": "Andy Williams",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 8,
+   "title": "Dracula",
+   "artist": "Tame Impala & JENNIE",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 9,
+   "title": "Santa Tell Me",
+   "artist": "Ariana Grande",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 10,
+   "title": "Stupid Song",
+   "artist": "Olivia Rodrigo",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 11,
+   "title": "Flower In A Hurricane",
+   "artist": "Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 12,
+   "title": "Housewife",
+   "artist": "Tate McRae",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 13,
+   "title": "BbY WOW",
+   "artist": "Karol G With Judeline & rusowsky",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 14,
+   "title": "Underneath The Tree",
+   "artist": "Kelly Clarkson",
+   "platform": "Billboard Hot 100"
+  },
+  {
    "rank": 15,
-   "title": "Jaded",
-   "artist": "Koe Wetzel & Ella Langley",
+   "title": "Nicole Kidman",
+   "artist": "ADELA",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 16,
-   "title": "Babydoll",
-   "artist": "Dominic Fike",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 17,
    "title": "Last Thing You Need",
    "artist": "Morgan Wallen",
    "platform": "Billboard Hot 100"
   },
   {
+   "rank": 17,
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "platform": "Billboard Hot 100"
+  },
+  {
    "rank": 18,
-   "title": "Been By Now",
-   "artist": "Morgan Wallen",
+   "title": "Stop The Wedding!",
+   "artist": "Ashe",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 19,
-   "title": "I Just Might",
-   "artist": "Bruno Mars",
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 20,
-   "title": "Expectations",
-   "artist": "Olivia Rodrigo & Chappell Roan",
+   "title": "The Christmas Song (Merry Christmas To You)",
+   "artist": "Nat \"King\" Cole",
    "platform": "Billboard Hot 100"
   }
  ]
