@@ -1,16 +1,16 @@
 {
- "updated": "2026/12/08 12:54",
+ "updated": "2026/12/09 00:14",
  "songs": [
   {
    "rank": 1,
-   "title": "Choosin' Texas",
-   "artist": "Ella Langley",
+   "title": "All I Want For Christmas Is You",
+   "artist": "Mariah Carey",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 2,
-   "title": "All I Want For Christmas Is You",
-   "artist": "Mariah Carey",
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
    "platform": "Billboard Hot 100"
   },
   {
@@ -21,104 +21,104 @@
   },
   {
    "rank": 4,
-   "title": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 5,
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 6,
-   "title": "Boston",
-   "artist": "Stella Lefty",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 7,
+   "rank": 5,
    "title": "It's The Most Wonderful Time Of The Year",
    "artist": "Andy Williams",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 8,
-   "title": "Dracula",
-   "artist": "Tame Impala & JENNIE",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 9,
+   "rank": 6,
    "title": "Santa Tell Me",
    "artist": "Ariana Grande",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 10,
-   "title": "Stupid Song",
-   "artist": "Olivia Rodrigo",
+   "rank": 7,
+   "title": "Choosin' Texas",
+   "artist": "Ella Langley",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 11,
-   "title": "Flower In A Hurricane",
-   "artist": "Justice, Tame Impala , SZA & King Gizzard & The Lizard Wizard",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 12,
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 13,
-   "title": "BbY WOW",
-   "artist": "Karol G With Judeline & rusowsky",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 14,
+   "rank": 8,
    "title": "Underneath The Tree",
    "artist": "Kelly Clarkson",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 15,
-   "title": "Nicole Kidman",
-   "artist": "ADELA",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 16,
-   "title": "Last Thing You Need",
-   "artist": "Morgan Wallen",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 17,
+   "rank": 9,
    "title": "Sleigh Ride",
    "artist": "The Ronettes",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 18,
-   "title": "Stop The Wedding!",
-   "artist": "Ashe",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 19,
+   "rank": 10,
    "title": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 20,
+   "rank": 11,
    "title": "The Christmas Song (Merry Christmas To You)",
    "artist": "Nat \"King\" Cole",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 12,
+   "title": "Feliz Navidad",
+   "artist": "Jose Feliciano",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 13,
+   "title": "A Holly Jolly Christmas",
+   "artist": "Burl Ives",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 14,
+   "title": "Christmas (Baby Please Come Home)",
+   "artist": "Darlene Love",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 15,
+   "title": "It's Beginning To Look A Lot Like Christmas",
+   "artist": "Michael Buble",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 16,
+   "title": "Boston",
+   "artist": "Stella Lefty",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 17,
+   "title": "Jingle Bells",
+   "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 18,
+   "title": "Deck The Halls",
+   "artist": "Nat King Cole",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 19,
+   "title": "White Christmas (1947)",
+   "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 20,
+   "title": "Stupid Song",
+   "artist": "Olivia Rodrigo",
    "platform": "Billboard Hot 100"
   }
  ]
