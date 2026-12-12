@@ -1,124 +1,124 @@
 {
- "updated": "2026/12/11 19:01",
+ "updated": "2026/12/12 12:25",
  "songs": [
   {
    "rank": 1,
-   "title": "All I Want for Christmas Is You",
-   "artist": "Mariah Carey",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 2,
    "title": "Last Christmas",
    "artist": "Wham!",
    "platform": "Spotify Global"
   },
   {
+   "rank": 2,
+   "title": "All I Want for Christmas Is You",
+   "artist": "Mariah Carey",
+   "platform": "Spotify Global"
+  },
+  {
    "rank": 3,
-   "title": "Flower In A Hurricane",
-   "artist": "Justice",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 4,
-   "title": "Stop The Wedding!",
-   "artist": "Ashe",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 5,
-   "title": "BbY WOW",
-   "artist": "KAROL G",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 6,
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
    "platform": "Spotify Global"
   },
   {
-   "rank": 7,
+   "rank": 4,
    "title": "Jingle Bell Rock",
    "artist": "Bobby Helms",
    "platform": "Spotify Global"
   },
   {
-   "rank": 8,
+   "rank": 5,
    "title": "Santa Tell Me",
    "artist": "Ariana Grande",
    "platform": "Spotify Global"
   },
   {
-   "rank": 9,
-   "title": "Snowman",
-   "artist": "Sia",
+   "rank": 6,
+   "title": "Stop The Wedding!",
+   "artist": "Ashe",
    "platform": "Spotify Global"
   },
   {
-   "rank": 10,
-   "title": "the cure",
-   "artist": "Olivia Rodrigo",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 11,
+   "rank": 7,
    "title": "Underneath the Tree",
    "artist": "Kelly Clarkson",
    "platform": "Spotify Global"
   },
   {
-   "rank": 12,
-   "title": "Babydoll",
-   "artist": "Jamie Miller",
+   "rank": 8,
+   "title": "BbY WOW",
+   "artist": "KAROL G",
    "platform": "Spotify Global"
   },
   {
-   "rank": 13,
-   "title": "Housewife",
-   "artist": "Tate McRae",
+   "rank": 9,
+   "title": "Flower In A Hurricane",
+   "artist": "Justice",
    "platform": "Spotify Global"
   },
   {
-   "rank": 14,
-   "title": "Suzuki (from GTAVI: The Album)",
-   "artist": "Fuerza Regida",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 15,
-   "title": "Nicole Kidman",
-   "artist": "ADÉLA",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 16,
+   "rank": 10,
    "title": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
    "platform": "Spotify Global"
   },
   {
-   "rank": 17,
-   "title": "It's Beginning to Look a Lot like Christmas",
-   "artist": "Michael Bublé",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 18,
+   "rank": 11,
    "title": "It's the Most Wonderful Time of the Year",
    "artist": "Andy Williams",
    "platform": "Spotify Global"
   },
   {
+   "rank": 12,
+   "title": "the cure",
+   "artist": "Olivia Rodrigo",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 13,
+   "title": "Babydoll",
+   "artist": "Jamie Miller",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 14,
+   "title": "Feliz Navidad",
+   "artist": "José Feliciano",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 15,
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 16,
+   "title": "It's Beginning to Look a Lot like Christmas",
+   "artist": "Michael Bublé",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 17,
+   "title": "Housewife",
+   "artist": "Tate McRae",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 18,
+   "title": "back to friends",
+   "artist": "sombr",
+   "platform": "Spotify Global"
+  },
+  {
    "rank": 19,
-   "title": "Ain't In LA",
-   "artist": "ADÉLA",
+   "title": "Holly Jolly Christmas",
+   "artist": "Michael Bublé",
    "platform": "Spotify Global"
   },
   {
    "rank": 20,
-   "title": "back to friends",
-   "artist": "sombr",
+   "title": "Ain't In LA",
+   "artist": "ADÉLA",
    "platform": "Spotify Global"
   }
  ]
