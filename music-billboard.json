@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/14 21:50",
+ "updated": "2026/12/15 19:11",
  "songs": [
   {
    "rank": 1,
@@ -9,14 +9,14 @@
   },
   {
    "rank": 2,
-   "title": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
+   "title": "Last Christmas",
+   "artist": "Wham!",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 3,
-   "title": "Last Christmas",
-   "artist": "Wham!",
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
    "platform": "Billboard Hot 100"
   },
   {
@@ -39,86 +39,86 @@
   },
   {
    "rank": 7,
-   "title": "Choosin' Texas",
-   "artist": "Ella Langley",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 8,
    "title": "Underneath The Tree",
    "artist": "Kelly Clarkson",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 9,
+   "rank": 8,
    "title": "Sleigh Ride",
    "artist": "The Ronettes",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 10,
-   "title": "Let It Snow! Let It Snow! Let It Snow!",
-   "artist": "Dean Martin",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 11,
+   "rank": 9,
    "title": "The Christmas Song (Merry Christmas To You)",
    "artist": "Nat \"King\" Cole",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 12,
+   "rank": 10,
    "title": "Feliz Navidad",
    "artist": "Jose Feliciano",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 13,
+   "rank": 11,
+   "title": "Let It Snow! Let It Snow! Let It Snow!",
+   "artist": "Dean Martin",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 12,
    "title": "A Holly Jolly Christmas",
    "artist": "Burl Ives",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 14,
+   "rank": 13,
    "title": "Christmas (Baby Please Come Home)",
    "artist": "Darlene Love",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 15,
+   "rank": 14,
    "title": "It's Beginning To Look A Lot Like Christmas",
    "artist": "Michael Buble",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 16,
-   "title": "Boston",
-   "artist": "Stella Lefty",
+   "rank": 15,
+   "title": "Vogue",
+   "artist": "Don Toliver Featuring Tame Impala & FKA Twigs",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 17,
+   "rank": 16,
    "title": "Jingle Bells",
    "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "title": "Deck The Halls",
    "artist": "Nat King Cole",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 19,
+   "rank": 18,
    "title": "White Christmas (1947)",
    "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
    "platform": "Billboard Hot 100"
   },
   {
+   "rank": 19,
+   "title": "Run Rudolph Run",
+   "artist": "Chuck Berry",
+   "platform": "Billboard Hot 100"
+  },
+  {
    "rank": 20,
-   "title": "Stupid Song",
-   "artist": "Olivia Rodrigo",
+   "title": "It's Beginning To Look A Lot Like Christmas",
+   "artist": "Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra",
    "platform": "Billboard Hot 100"
   }
  ]
