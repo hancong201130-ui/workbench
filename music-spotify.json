@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/26 05:26",
+ "updated": "2026/12/26 09:29",
  "songs": [
   {
    "rank": 1,
@@ -21,26 +21,26 @@
   },
   {
    "rank": 4,
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 5,
    "title": "Santa Tell Me",
    "artist": "Ariana Grande",
    "platform": "Spotify Global"
   },
   {
-   "rank": 5,
+   "rank": 6,
    "title": "Underneath the Tree",
    "artist": "Kelly Clarkson",
    "platform": "Spotify Global"
   },
   {
-   "rank": 6,
-   "title": "Stop The Wedding!",
-   "artist": "Ashe",
-   "platform": "Spotify Global"
-  },
-  {
    "rank": 7,
-   "title": "BbY WOW",
-   "artist": "KAROL G",
+   "title": "It's the Most Wonderful Time of the Year",
+   "artist": "Andy Williams",
    "platform": "Spotify Global"
   },
   {
@@ -51,74 +51,74 @@
   },
   {
    "rank": 9,
-   "title": "It's the Most Wonderful Time of the Year",
-   "artist": "Andy Williams",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 10,
    "title": "Let It Snow! Let It Snow! Let It Snow!",
    "artist": "Dean Martin",
    "platform": "Spotify Global"
   },
   {
-   "rank": 11,
-   "title": "Flower In A Hurricane",
-   "artist": "Justice",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 12,
-   "title": "Sleigh Ride",
-   "artist": "The Ronettes",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 13,
+   "rank": 10,
    "title": "It's Beginning to Look a Lot like Christmas",
    "artist": "Michael Bublé",
    "platform": "Spotify Global"
   },
   {
-   "rank": 14,
-   "title": "the cure",
-   "artist": "Olivia Rodrigo",
+   "rank": 11,
+   "title": "Sleigh Ride",
+   "artist": "The Ronettes",
    "platform": "Spotify Global"
   },
   {
-   "rank": 15,
-   "title": "Babydoll",
-   "artist": "Jamie Miller",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 16,
-   "title": "Housewife",
-   "artist": "Tate McRae",
-   "platform": "Spotify Global"
-  },
-  {
-   "rank": 17,
+   "rank": 12,
    "title": "Holly Jolly Christmas",
    "artist": "Michael Bublé",
    "platform": "Spotify Global"
   },
   {
-   "rank": 18,
+   "rank": 13,
    "title": "Mistletoe",
    "artist": "Justin Bieber",
    "platform": "Spotify Global"
   },
   {
+   "rank": 14,
+   "title": "Happy Xmas (War Is Over) - Remastered 2010",
+   "artist": "John Lennon",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 15,
+   "title": "Stop The Wedding!",
+   "artist": "Ashe",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 16,
+   "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+   "artist": "Paul McCartney",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 17,
+   "title": "BbY WOW",
+   "artist": "KAROL G",
+   "platform": "Spotify Global"
+  },
+  {
+   "rank": 18,
+   "title": "Driving Home for Christmas - 2019 Remaster",
+   "artist": "Chris Rea",
+   "platform": "Spotify Global"
+  },
+  {
    "rank": 19,
-   "title": "back to friends",
-   "artist": "sombr",
+   "title": "It's Beginning to Look a Lot Like Christmas",
+   "artist": "Perry Como",
    "platform": "Spotify Global"
   },
   {
    "rank": 20,
-   "title": "Christmas (Baby Please Come Home)",
-   "artist": "Darlene Love",
+   "title": "the cure",
+   "artist": "Olivia Rodrigo",
    "platform": "Spotify Global"
   }
  ]
