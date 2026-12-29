@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/29 17:52",
+ "updated": "2026/12/30 01:43",
  "songs": [
   {
    "rank": 1,
@@ -9,20 +9,20 @@
   },
   {
    "rank": 2,
-   "title": "Jingle Bell Rock",
-   "artist": "Bobby Helms",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 3,
    "title": "Last Christmas",
    "artist": "Wham!",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 4,
+   "rank": 3,
    "title": "Rockin' Around The Christmas Tree",
    "artist": "Brenda Lee",
+   "platform": "Billboard Hot 100"
+  },
+  {
+   "rank": 4,
+   "title": "Jingle Bell Rock",
+   "artist": "Bobby Helms",
    "platform": "Billboard Hot 100"
   },
   {
@@ -93,32 +93,32 @@
   },
   {
    "rank": 16,
-   "title": "Jingle Bells",
-   "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
-   "platform": "Billboard Hot 100"
-  },
-  {
-   "rank": 17,
    "title": "White Christmas (1947)",
    "artist": "Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra",
    "platform": "Billboard Hot 100"
   },
   {
-   "rank": 18,
+   "rank": 17,
    "title": "Deck The Halls",
    "artist": "Nat King Cole",
    "platform": "Billboard Hot 100"
   },
   {
+   "rank": 18,
+   "title": "Jingle Bells",
+   "artist": "Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins",
+   "platform": "Billboard Hot 100"
+  },
+  {
    "rank": 19,
-   "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
-   "artist": "Gene Autry",
+   "title": "Santa Baby",
+   "artist": "Eartha Kitt With Henri Rene And His Orchestra",
    "platform": "Billboard Hot 100"
   },
   {
    "rank": 20,
-   "title": "It's Beginning To Look A Lot Like Christmas",
-   "artist": "Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra",
+   "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+   "artist": "Gene Autry",
    "platform": "Billboard Hot 100"
   }
  ]
